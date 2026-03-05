@@ -1,0 +1,20 @@
+# 核心数据处理
+pandas>=2.0.0
+numpy>=1.24.0
+
+# 可视化（绘图）
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# 机器学习核心库
+scikit-learn>=1.2.0
+xgboost>=2.0.0
+
+# 科学计算
+scipy>=1.10.0
+
+# Excel文件读取（代码中加载xlsx数据集）
+openpyxl>=3.1.0
+
+# 可选：OpenML数据集获取（代码中加载adult/ames_housing）
+openml>=0.13.0
